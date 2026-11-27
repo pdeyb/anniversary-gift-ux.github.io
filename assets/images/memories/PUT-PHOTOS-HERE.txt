@@ -1,0 +1,1 @@
+Drop your pictures in this folder, then set photo: "assets/images/memories/yourfile.jpg" in assets/js/config.js

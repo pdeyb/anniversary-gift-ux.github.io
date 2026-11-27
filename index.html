@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbe3e6">
+  <meta name="robots" content="noindex, nofollow">
+  <title>For Lalab ♡</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 30'%3E%3Cpath fill='%23b83d65' d='M16 29C6 22 1 16 1 9.5 1 4.8 4.6 1 9 1c3 0 5.500 1.700 7 4.200C17.500 2.700 20 1 23 1c4.400 0 8 3.800 8 8.500C31 16 26 22 16 29z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js', 'locked');</script>
+</head>
+<body>
+
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <symbol id="heart" viewBox="0 0 32 30">
+      <path d="M16 29C6 22 1 16 1 9.5 1 4.800 4.600 1 9 1c3 0 5.500 1.700 7 4.200C17.500 2.700 20 1 23 1c4.400 0 8 3.800 8 8.500C31 16 26 22 16 29z"/>
+    </symbol>
+  </svg>
+
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="top">
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-note"><span>for Lalab</span></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal"><svg><use href="#heart"/></svg></div>
+    </div>
+
+    <h1><span>To my favorite person,</span> <span class="name">Kyla David&nbsp;♡</span></h1>
+    <p class="subheading">Happy 7th Anniversary, Lalab!</p>
+    <p class="lead">If I could turn all my feelings into code, I think this website still wouldn't have enough storage.</p>
+    <button class="btn btn-primary" id="openBtn" type="button">Open your little surprise ♡</button>
+  </header>
+
+  <main id="surprise">
+
+    <!-- ===== LOVE STORY ===== -->
+    <section class="section story" id="story" aria-labelledby="storyTitle">
+      <div class="head">
+        <h2 id="storyTitle" tabindex="-1">Our little love story</h2>
+        <p>Turn the pages. Swipe, tap a heart, or use the arrows.</p>
+      </div>
+
+      <ol class="rail" id="rail" aria-label="Memories timeline"></ol>
+
+      <div class="album" id="album">
+        <div class="pages" id="pages" aria-live="polite"></div>
+      </div>
+
+      <div class="album-nav">
+        <button class="round" id="prevBtn" type="button" aria-label="Previous memory">‹</button>
+        <span id="pageCount"></span>
+        <button class="round" id="nextBtn" type="button" aria-label="Next memory">›</button>
+      </div>
+    </section>
+
+    <!-- ===== REASONS ===== -->
+    <section class="section reasons" aria-labelledby="reasonsTitle">
+      <div class="head">
+        <h2 id="reasonsTitle">Things I love about you</h2>
+        <p>Tap a card to open it.</p>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p class="cards-done" id="cardsDone" role="status"></p>
+    </section>
+
+    <!-- ===== LETTER ===== -->
+    <section class="section letter-section" aria-labelledby="letterTitle">
+      <div class="head">
+        <h2 id="letterTitle">A little message from your IT boyfriend</h2>
+      </div>
+      <article class="paper" id="paper">
+        <div id="letterFull" class="sr-only"></div>
+        <div id="letterTyped" aria-hidden="true"></div>
+        <p class="signature" id="signature"></p>
+      </article>
+      <button class="btn btn-quiet" id="skipBtn" type="button">Show the whole letter</button>
+    </section>
+
+    <!-- ===== QUESTION ===== -->
+    <section class="section question" aria-labelledby="questionTitle">
+      <div class="dialog">
+        <h2 id="questionTitle">Important Question, Lalab...</h2>
+        <p class="ask">Do you still love your handsome, slightly annoying IT boyfriend?</p>
+        <div class="arena" id="arena">
+          <button class="btn btn-primary" id="yesBtn" type="button">YES, OF COURSE!&nbsp;♡</button>
+          <button class="btn btn-no" id="noBtn" type="button">NOPE</button>
+        </div>
+        <p class="verdict" id="verdict" role="status"></p>
+      </div>
+    </section>
+
+    <!-- ===== COUNTER ===== -->
+    <section class="section counter" aria-labelledby="counterTitle">
+      <div class="head">
+        <h2 id="counterTitle">Our love counter</h2>
+        <p id="since"></p>
+      </div>
+      <div class="clock" id="clock" role="timer" aria-live="off">
+        <div class="unit unit-days"><span class="digits" data-unit="days">0</span><span class="label">Days together</span></div>
+        <div class="unit"><span class="digits" data-unit="hours">00</span><span class="label">Hours</span></div>
+        <div class="unit"><span class="digits" data-unit="minutes">00</span><span class="label">Minutes</span></div>
+        <div class="unit"><span class="digits" data-unit="seconds">00</span><span class="label">Seconds</span></div>
+      </div>
+      <p class="clock-note">and still counting ♡</p>
+    </section>
+
+    <!-- ===== FINAL ===== -->
+    <section class="section finale" aria-labelledby="finaleTitle">
+      <div class="big-heart" id="bigHeart" aria-hidden="true">
+        <svg><use href="#heart"/></svg>
+        <span>Lalab</span>
+      </div>
+      <h2 id="finaleTitle">One Last Thing, My Lalab...</h2>
+      <p>Out of all the things I could create, I'm happiest that I get to create memories with you.</p>
+      <p>Thank you for being part of my life. I don't know exactly what the future holds, but I hope I get to spend more of it with you.</p>
+      <p>Happy Anniversary, my love.</p>
+      <p class="always">I love you, Kyla David. Always.&nbsp;♡</p>
+      <button class="btn btn-primary" id="hugBtn" type="button">Click for one last hug ♡</button>
+      <p class="hug-msg" id="hugMsg" role="status"></p>
+    </section>
+
+    <footer>
+      <p>Made with a little bit of technology and a lot of love.</p>
+      <a href="#top">Read it again ♡</a>
+    </footer>
+  </main>
+
+  <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
